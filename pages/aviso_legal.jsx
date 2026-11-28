@@ -31,7 +31,7 @@ const secciones = [
     t: "2. Naturaleza de los servicios",
     p: [
       "Los servicios que se ofrecen en la web son de acompañamiento personal y espiritual, coaching y consultoría organizacional. No constituyen un tratamiento médico, psicológico ni psiquiátrico, ni sustituyen la atención de profesionales de la salud.",
-      "Prácticas como la canalización, los registros akáshicos, las regresiones o el análisis de sueños se ofrecen como experiencias espirituales y de exploración personal, basadas en la vivencia y las creencias de quien las vive. No se garantiza ningún resultado concreto, no se pretende demostrarlas científicamente y no incluyen diagnósticos, predicciones ni consejos médicos, legales o financieros.",
+      "Prácticas como la canalización, los registros akáshicos, las regresiones o el análisis de sueños se ofrecen como experiencias espirituales y de exploración personal, basadas en la vivencia y las creencias de quien las vive. No son predicciones ni consejos médicos, legales o financieros.",
       "La formación de la titular en Master en Terapia Transpersonal a traveś del Instituto Ami de Barcelona y la universisdad de Florida de Open University of Advanced Sciences Inc. formación no reglada en España.",
       "Los servicios están dirigidos a personas adultas. En el caso de menores de edad, es necesaria la autorización de sus representantes legales.",
       "Si atraviesas un momento de malestar intenso o una crisis, contacta con tu médico o psicólogo, con el 112 o con el 024 (línea de atención a la conducta suicida)."
