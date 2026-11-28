@@ -262,6 +262,9 @@ export default function Home() {
         <p style={{ fontSize: '0.8rem', lineHeight: '1.6', color: '#555', margin: 0 }}>
           Los servicios de esta web son experiencias de acompañamiento personal y espiritual. No constituyen un tratamiento médico ni psicológico ni sustituyen la atención de profesionales de la salud. Si atraviesas un momento de malestar intenso o una crisis, contacta con tu médico o psicólogo, con el 112 o con el 024.
         </p>
+         <p style={{ marginBottom: '12px' }}>
+          <a href="/aviso-legal" style={{ color: '#1A1A1A', margin: '0 10px' }}>Aviso legal</a>
+         </p>
       </section>
 
       <footer style={{ padding: '30px 20px 60px', textAlign: 'center', fontSize: '0.8rem' }}>
