@@ -265,7 +265,7 @@ export default function Home() {
       </section>
 
       <footer style={{ padding: '30px 20px 60px', textAlign: 'center', fontSize: '0.8rem' }}>
-        /* Cuando existan las páginas legales, descomentar y crear las rutas: */
+        {/* Cuando existan las páginas legales, descomentar y crear las rutas: */}
         <p style={{ marginBottom: '12px' }}>
           <a href="/aviso-legal" style={{ color: '#1A1A1A', margin: '0 10px' }}>Aviso legal</a>
           <a href="/privacidad" style={{ color: '#1A1A1A', margin: '0 10px' }}>Política de privacidad</a>
