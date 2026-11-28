@@ -18,7 +18,7 @@ export default function Nav({ logo }) {
   };
 
   const menuItems = [
-    { n: "Quién soy", l: "/quien-soy" },
+    { n: "Quién soy, Formación", l: "/quien-soy" },
  
     { n: "Entrevistas", l: "/entrevistas" },
     { n: "Conversaciones con Mayka", l: "/conversaciones" },
